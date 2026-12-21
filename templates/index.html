@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>复诊小助手 · 银发复诊协同办理</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>复诊小助手</h1>
+    <p class="subtitle">帮您预约复诊 · 准备材料 · 提醒出行 · 通知家属</p>
+  </header>
+
+  <main class="chat" id="chat" aria-live="polite"></main>
+
+  <section class="card-wrap" id="cardWrap" hidden>
+    <div class="result-card" id="resultCard"></div>
+  </section>
+
+  <footer class="inputbar">
+    <div class="row">
+      <button class="big-btn ghost" id="voiceBtn" type="button">🎤 模拟语音输入</button>
+      <button class="big-btn ghost" id="speakBtn" type="button">🔊 朗读上一条</button>
+      <button class="big-btn ghost" id="resetBtn" type="button">↺ 重新开始</button>
+    </div>
+    <div class="row">
+      <input id="input" class="input" type="text" placeholder="请在这里输入，例如：我想去市中心医院复诊" autocomplete="off">
+      <button class="big-btn primary" id="sendBtn" type="button">发送</button>
+    </div>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
